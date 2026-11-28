@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DESIGN PREVIEW — ssangyong.autos (pas le site LIVE)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ssangyong.autos.tokens.css">
+<link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<div class="pv-banner" role="note">
+  <strong>DESIGN PREVIEW — NOT THE LIVE WEBSITE</strong>
+  <span>Aperçu du Design System v2.1.0 · aucune commande, aucun compte, aucun appel d'écriture</span>
+  <nav class="pv-jump" aria-label="Sections de l'aperçu">
+    <a href="#/">Accueil</a><a href="#/modeles">Modèles</a><a href="#/modele/Actyon-I">Page modèle</a><a href="#/categories">Catégories</a><a href="#/categorie/freinage">Détail catégorie</a><a href="#/recherche?q=plaquette">Recherche</a><a href="#/publicite">Système pub</a>
+  </nav>
+</div>
+<a class="sy-skip" href="#main">Aller au contenu</a>
+
+<!-- slot top = AD-1 (protected, original file, original link/target) -->
+<aside class="sy-ad sy-ad--top" data-slot="top" aria-label="Publicité">
+  <a href="https://wa.me/21698999660?text=Bonjour%2C%20je%20cherche%20une%20pi%C3%A8ce%20pour%20ma%20SsangYong" target="_blank" rel="noopener" aria-label="WhatsApp — trouver votre pièce (nouvelle fenêtre)">
+    <img src="assets/ad-1.png" width="2172" height="116" alt="Contactez-nous sur WhatsApp pour trouver votre pièce SsangYong">
+  </a>
+</aside>
+
+<div class="sy-utility">
+  <div class="sy-container sy-utility__in">
+    <span>Livraison partout en Tunisie · Paiement à la livraison</span>
+    <a href="https://wa.me/21698999660" target="_blank" rel="noopener">Assistance WhatsApp</a>
+  </div>
+</div>
+
+<header class="sy-header" id="header">
+  <div class="sy-container sy-header__in">
+    <button class="sy-icon-btn sy-burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a class="sy-logo" href="#/" aria-label="ssangyong.autos — accueil"><img src="assets/logo.png" width="743" height="250" alt="SsangYong.autos"></a>
+    <nav class="sy-nav" aria-label="Principale">
+      <a href="#/" data-nav="home">Accueil</a>
+      <a href="#/modeles" data-nav="modeles">Modèles</a>
+      <a href="#/categories" data-nav="categories">Catégories</a>
+      <a href="#/recherche?q=" data-nav="recherche">Catalogue</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+    </nav>
+    <form class="sy-search sy-search--header" role="search" data-search>
+      <label class="sy-visually-hidden" for="q-header">Rechercher une pièce</label>
+      <input id="q-header" name="q" type="search" placeholder="Référence, pièce, modèle…" autocomplete="off">
+      <button class="sy-icon-btn" aria-label="Rechercher"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    </form>
+    <div class="sy-header__actions">
+      <button class="sy-icon-btn sy-search-toggle" id="searchToggle" aria-label="Rechercher" aria-expanded="false" aria-controls="mobileSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+      <a class="sy-vehicle-chip" id="vehicleChip" href="#/modeles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l2-6h14l2 6v3H3z M7 18v2M17 18v2"/></svg><span id="vehicleLabel">Mon véhicule</span></a>
+      <button class="sy-icon-btn" aria-label="Panier (aperçu, inactif)" data-demo="Le panier n'est pas actif dans l'aperçu."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 12h12l2-8H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></button>
+    </div>
+  </div>
+  <form class="sy-search sy-search--mobile sy-container" id="mobileSearch" role="search" data-search hidden>
+    <label class="sy-visually-hidden" for="q-mobile">Rechercher une pièce</label>
+    <input id="q-mobile" name="q" type="search" placeholder="Référence, pièce, modèle…">
+    <button class="sy-btn sy-btn--primary">Rechercher</button>
+  </form>
+</header>
+
+<div class="sy-drawer" id="drawer" hidden>
+  <div class="sy-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="sy-drawer__head"><img src="assets/logo.png" alt="SsangYong.autos" height="32"><button class="sy-icon-btn" id="drawerClose" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <nav aria-label="Menu mobile">
+      <a href="#/">Accueil</a><a href="#/modeles">Modèles</a><a href="#/categories">Catégories</a><a href="#/recherche?q=">Catalogue</a><a href="#/contact">Contact</a>
+    </nav>
+    <a class="sy-btn sy-btn--whatsapp sy-btn--block" href="https://wa.me/21698999660" target="_blank" rel="noopener">Assistance WhatsApp</a>
+  </div>
+</div>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="sy-footer">
+  <div class="sy-container sy-footer__grid">
+    <div class="sy-footer__brand">
+      <img src="assets/logo.png" alt="SsangYong.autos" height="40">
+      <p>Pièces détachées et accessoires d'origine et adaptables pour véhicules SsangYong, livrés partout en Tunisie. Paiement à la livraison, assistance WhatsApp.</p>
+    </div>
+    <div><h2>Navigation</h2><ul><li><a href="#/">Accueil</a></li><li><a href="#/modeles">Modèles</a></li><li><a href="#/categories">Catégories</a></li><li><a href="#/recherche?q=">Catalogue</a></li></ul></div>
+    <div><h2>Catégories</h2><ul id="footerCats"></ul></div>
+    <div><h2>Infos utiles</h2><ul><li><a href="#/contact">Livraison &amp; retours</a></li><li><a href="#/contact">Garantie</a></li><li><a href="#/contact">CGV</a></li><li><a href="#/contact">Confidentialité</a></li><li><a href="#/contact">À propos</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="https://wa.me/21698999660?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20ssangyong.autos" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://m.me/ssangyong.autos" target="_blank" rel="noopener">Messenger</a></li><li><a href="https://facebook.com/ssangyong.autos" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://instagram.com/ssangyong.autos" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://tiktok.com/@ssangyong.autos" target="_blank" rel="noopener">TikTok</a></li></ul>
+      <p class="sy-footer__note">Liens repris du site LIVE. Adresse et horaires : non fournis — à compléter par le propriétaire.</p></div>
+  </div>
+  <div class="sy-footer__bottom"><div class="sy-container">© ssangyong.autos · DESIGN PREVIEW — not the live website</div></div>
+</footer>
+
+<div class="sy-toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="preview.js"></script>
+</body>
+</html>
