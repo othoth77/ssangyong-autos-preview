@@ -8,6 +8,7 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--sy-font-display); font-weight: 600; line-height: 1.15; margin: 0; letter-spacing: .01em; }
 svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+main:focus { outline: none; box-shadow: none; }
 :focus-visible { outline: none; box-shadow: var(--sy-focus-ring); border-radius: var(--sy-radius-sm); }
 .sy-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .sy-container { width: 100%; max-width: var(--sy-container-max); margin: 0 auto; padding: 0 var(--sy-gutter); }
